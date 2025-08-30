@@ -1,0 +1,126 @@
+{
+  "project_info": {
+    "project_number": "1000638500002",
+    "project_id": "carrenting-ca6ac",
+    "storage_bucket": "carrenting-ca6ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1000638500002:android:7ea0679d0647980dcf9bfb",
+        "android_client_info": {
+          "package_name": "com.example.renty"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1000638500002-unpk9o3mrun3qsqitv8codaqj9mklbbc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFFVOvYo1dnyPLc0zUmeNp0wJdQqlfxCw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1000638500002-unpk9o3mrun3qsqitv8codaqj9mklbbc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1000638500002-o7nn2lmeadrcbposuanbs3fsl969nfpm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.carrentapp1122"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1000638500002:android:8da68a8658acf578cf9bfb",
+        "android_client_info": {
+          "package_name": "com.mycompany.carrentapp1122"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1000638500002-jb8ucguuenc68ouo6rhm65roeeumm5n4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.carrentapp1122",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "1000638500002-unpk9o3mrun3qsqitv8codaqj9mklbbc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFFVOvYo1dnyPLc0zUmeNp0wJdQqlfxCw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1000638500002-unpk9o3mrun3qsqitv8codaqj9mklbbc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1000638500002-o7nn2lmeadrcbposuanbs3fsl969nfpm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.carrentapp1122"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1000638500002:android:d58eb8a2eb935bb3cf9bfb",
+        "android_client_info": {
+          "package_name": "com.shahd.carrenting"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1000638500002-unpk9o3mrun3qsqitv8codaqj9mklbbc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFFVOvYo1dnyPLc0zUmeNp0wJdQqlfxCw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1000638500002-unpk9o3mrun3qsqitv8codaqj9mklbbc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1000638500002-o7nn2lmeadrcbposuanbs3fsl969nfpm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.carrentapp1122"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
